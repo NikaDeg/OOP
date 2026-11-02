@@ -10,6 +10,9 @@
       <module fileurl="file://$PROJECT_DIR$/Module2_1/Module2_1.iml" filepath="$PROJECT_DIR$/Module2_1/Module2_1.iml" />
       <module fileurl="file://$PROJECT_DIR$/Module2_2/Module2_2.iml" filepath="$PROJECT_DIR$/Module2_2/Module2_2.iml" />
       <module fileurl="file://$PROJECT_DIR$/Module2_3/Module2_3.iml" filepath="$PROJECT_DIR$/Module2_3/Module2_3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Module3_1/Module3_1.iml" filepath="$PROJECT_DIR$/Module3_1/Module3_1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Module3_1/Tasks1and2/Tasks1and2.iml" filepath="$PROJECT_DIR$/Module3_1/Tasks1and2/Tasks1and2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Module3_1/Tasks3and4/Tasks3and4.iml" filepath="$PROJECT_DIR$/Module3_1/Tasks3and4/Tasks3and4.iml" />
     </modules>
   </component>
 </project>
