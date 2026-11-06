@@ -2,6 +2,9 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/Module3_4/1_task/1_task.iml" filepath="$PROJECT_DIR$/Module3_4/1_task/1_task.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Module3_4/2_task/2_task.iml" filepath="$PROJECT_DIR$/Module3_4/2_task/2_task.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Module3_4/3_task/3_task.iml" filepath="$PROJECT_DIR$/Module3_4/3_task/3_task.iml" />
       <module fileurl="file://$PROJECT_DIR$/Assignments.iml" filepath="$PROJECT_DIR$/Assignments.iml" />
       <module fileurl="file://$PROJECT_DIR$/Module1_1/Module1_1.iml" filepath="$PROJECT_DIR$/Module1_1/Module1_1.iml" />
       <module fileurl="file://$PROJECT_DIR$/Module1_2/Module1_2.iml" filepath="$PROJECT_DIR$/Module1_2/Module1_2.iml" />
@@ -12,12 +15,15 @@
       <module fileurl="file://$PROJECT_DIR$/Module2_3/Module2_3.iml" filepath="$PROJECT_DIR$/Module2_3/Module2_3.iml" />
       <module fileurl="file://$PROJECT_DIR$/Module3_1/Module3_1.iml" filepath="$PROJECT_DIR$/Module3_1/Module3_1.iml" />
       <module fileurl="file://$PROJECT_DIR$/Module3_2/Module3_2.iml" filepath="$PROJECT_DIR$/Module3_2/Module3_2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Module3_3/Module3_3.iml" filepath="$PROJECT_DIR$/Module3_3/Module3_3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Module3_4/Module3_4.iml" filepath="$PROJECT_DIR$/Module3_4/Module3_4.iml" />
       <module fileurl="file://$PROJECT_DIR$/Module3_2/Task1/Task1.iml" filepath="$PROJECT_DIR$/Module3_2/Task1/Task1.iml" />
       <module fileurl="file://$PROJECT_DIR$/Module3_2/Task2/Task2.iml" filepath="$PROJECT_DIR$/Module3_2/Task2/Task2.iml" />
       <module fileurl="file://$PROJECT_DIR$/Module3_2/Task3/Task3.iml" filepath="$PROJECT_DIR$/Module3_2/Task3/Task3.iml" />
       <module fileurl="file://$PROJECT_DIR$/Module3_2/Task4/Task4.iml" filepath="$PROJECT_DIR$/Module3_2/Task4/Task4.iml" />
       <module fileurl="file://$PROJECT_DIR$/Module3_1/Tasks1and2/Tasks1and2.iml" filepath="$PROJECT_DIR$/Module3_1/Tasks1and2/Tasks1and2.iml" />
       <module fileurl="file://$PROJECT_DIR$/Module3_1/Tasks3and4/Tasks3and4.iml" filepath="$PROJECT_DIR$/Module3_1/Tasks3and4/Tasks3and4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Module3_3/library/library.iml" filepath="$PROJECT_DIR$/Module3_3/library/library.iml" />
     </modules>
   </component>
 </project>
