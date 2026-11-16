@@ -22,7 +22,6 @@ public class Main {
             allSums.add(new SumCalculation(numbers, start, end));
         }
 
-
         for (SumCalculation s : allSums)
             s.start();
 
