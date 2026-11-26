@@ -7,14 +7,18 @@
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <module name="Module6_3" />
+        <module name="Module7.1" />
         <module name="Module6_4" />
         <module name="Module6_1" />
+        <module name="Module7_11" />
         <module name="Module6_2" />
       </profile>
     </annotationProcessing>
     <bytecodeTargetLevel>
       <module name="Assignments" target="21" />
       <module name="dental-clinic-simulator" target="21" />
+      <module name="Module7_1" target="27" />
+      <module name="Module7_11" target="27" />
     </bytecodeTargetLevel>
   </component>
 </project>

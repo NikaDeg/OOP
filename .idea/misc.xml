@@ -9,7 +9,14 @@
         <option value="$PROJECT_DIR$/Module6_2/pom.xml" />
         <option value="$PROJECT_DIR$/Module6_3/pom.xml" />
         <option value="$PROJECT_DIR$/Module6_4/pom.xml" />
+        <option value="$PROJECT_DIR$/../Module7_1/pom.xml" />
+        <option value="$PROJECT_DIR$/Module7_1/pom.xml" />
       </list>
+    </option>
+    <option name="ignoredFiles">
+      <set>
+        <option value="$PROJECT_DIR$/../Module7_1/pom.xml" />
+      </set>
     </option>
   </component>
   <component name="ProjectRootManager" version="2" default="true" project-jdk-name="openjdk-27" project-jdk-type="JavaSDK">
