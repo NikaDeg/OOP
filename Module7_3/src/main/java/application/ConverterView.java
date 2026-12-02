@@ -7,12 +7,12 @@ import javafx.scene.control.*;
 import javafx.stage.Stage;
 import javafx.scene.Scene;
 import javafx.scene.layout.*;
-import entity.ConverterModel;
+import entity.Currency;
 
 
 public class ConverterView extends Application{
-    private ComboBox<ConverterModel> fromBox = new ComboBox<>();
-    private ComboBox<ConverterModel> toBox = new ComboBox<>();
+    private ComboBox<Currency> fromBox = new ComboBox<>();
+    private ComboBox<Currency> toBox = new ComboBox<>();
     private TextField inputField = new TextField();
     private TextField resultField = new TextField();
     private Button convertButton = new Button("Convert");
@@ -86,8 +86,8 @@ public class ConverterView extends Application{
 //        MariaDbJpaConnection.terminate();
 //    }
 
-    public ComboBox<ConverterModel> getFromBox() { return fromBox; }
-    public ComboBox<ConverterModel> getToBox() { return toBox; }
+    public ComboBox<Currency> getFromBox() { return fromBox; }
+    public ComboBox<Currency> getToBox() { return toBox; }
     public TextField getInputField() { return inputField; }
     public Button getConvertButton() { return convertButton; }
     public Button getAddButton() { return addButton; }

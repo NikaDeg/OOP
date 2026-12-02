@@ -3,21 +3,20 @@ package entity;
 import jakarta.persistence.*;
 
 @Entity
-@Table(name = "currency")
 
-public class ConverterModel {
+public class Currency {
     @Id
     private String abbreviation;
     private String name;
-    private double conversionRateToUSD;
+    private double rate;
 
-    public ConverterModel(String abbreviation, String name, double conversionRateToUSD) {
+    public Currency(String abbreviation, String name, double rate) {
         this.abbreviation = abbreviation;
         this.name = name;
-        this.conversionRateToUSD = conversionRateToUSD;
+        this.rate = rate;
     }
 
-    public ConverterModel() {
+    public Currency() {
     }
 
     public String getAbbreviation() {
@@ -28,8 +27,8 @@ public class ConverterModel {
         return name;
     }
 
-    public double getConversionRateToUSD() {
-        return conversionRateToUSD;
+    public double getRate() {
+        return rate;
     }
 
     public void setAbbreviation(String abbreviation) {
@@ -40,8 +39,8 @@ public class ConverterModel {
         this.name = name;
     }
 
-    public void setConversionRateToUSD(double conversionRateToUSD) {
-        this.conversionRateToUSD = conversionRateToUSD;
+    public void setRate(double rate) {
+        this.rate = rate;
     }
 
     @Override

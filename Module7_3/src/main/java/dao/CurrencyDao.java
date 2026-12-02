@@ -1,27 +1,27 @@
 package dao;
 
-import entity.ConverterModel;
+import entity.Currency;
 import jakarta.persistence.EntityManager;
 import java.util.List;
 
 public class CurrencyDao {
 
-    public void persist(ConverterModel currency) {
+    public void persist(Currency currency) {
         EntityManager em = datasource.MariaDbJpaConnection.getInstance();
         em.getTransaction().begin();
         em.persist(currency);
         em.getTransaction().commit();
     }
 
-    public ConverterModel find(String abbreviation) {
+    public Currency find(String abbreviation) {
         EntityManager em = datasource.MariaDbJpaConnection.getInstance();
-        ConverterModel currency = em.find(ConverterModel.class, abbreviation);
+        Currency currency = em.find(Currency.class, abbreviation);
         return currency;
     }
 
-    public List<ConverterModel> findAll() {
+    public List<Currency> findAll() {
         EntityManager em = datasource.MariaDbJpaConnection.getInstance();
-        List<ConverterModel> currencies = em.createQuery("select c from ConverterModel c", ConverterModel.class).getResultList();
+        List<Currency> currencies = em.createQuery("select c from Currency c", Currency.class).getResultList();
         return currencies;
     }
 

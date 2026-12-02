@@ -1,7 +1,9 @@
 package controller;
 
 import dao.CurrencyDao;
-import entity.ConverterModel;
+import dao.TransactionDao;
+import entity.Currency;
+import entity.Transaction;
 import javafx.event.ActionEvent;
 import javafx.event.EventHandler;
 import application.ConverterView;
@@ -11,12 +13,13 @@ import java.util.List;
 public class ConverterController {
     private ConverterView gui;
     private CurrencyDao currencyDao = new CurrencyDao();
+    private TransactionDao transactionDao = new TransactionDao();
 
     public ConverterController(ConverterView gui) {
         this.gui = gui;
         try {
 
-            List<ConverterModel> currencies = currencyDao.findAll();
+            List<Currency> currencies = currencyDao.findAll();
             if (currencies.isEmpty()) {
                 gui.setResult("Error in loading DB");
             } else {
@@ -41,8 +44,8 @@ public class ConverterController {
     }
 
     public void convert() {
-        ConverterModel from = gui.getFromBox().getValue();
-        ConverterModel to = gui.getToBox().getValue();
+        Currency from = gui.getFromBox().getValue();
+        Currency to = gui.getToBox().getValue();
         String text = gui.getInputField().getText();
 
         if (from == null || to == null) {
@@ -57,22 +60,28 @@ public class ConverterController {
         try {
             double amount = Double.parseDouble(text);
 
-            ConverterModel fromCurrency = currencyDao.find(from.getAbbreviation());
-            ConverterModel toCurrency = currencyDao.find(to.getAbbreviation());
+            Currency fromCurrency = currencyDao.find(from.getAbbreviation());
+            Currency toCurrency = currencyDao.find(to.getAbbreviation());
 
             if (fromCurrency == null || toCurrency == null) {
                 gui.setResult("cannot fetch exchange rate");
                 return;
             }
 
-            double fromRate = fromCurrency.getConversionRateToUSD();
-            double toRate = toCurrency.getConversionRateToUSD();
+            double fromRate = fromCurrency.getRate();
+            double toRate = toCurrency.getRate();
 
             double inUSD = amount * fromRate;
             double result = inUSD / toRate;
 
             String resultText = String.format("%.2f", result);
             gui.setResult(resultText + " " + to.getAbbreviation());
+            try {
+                transactionDao.persist(new Transaction(amount, fromCurrency, toCurrency));
+            } catch (Exception e) {
+                gui.setResult("Converted, but the transaction could not be saved");
+                e.printStackTrace();
+            }
 
         } catch (NumberFormatException e) {
             gui.setResult("Enter a number");
@@ -113,7 +122,7 @@ public class ConverterController {
                 return;
             }
 
-            currencyDao.persist(new ConverterModel(abbreviation, name, rate));
+            currencyDao.persist(new Currency(abbreviation, name, rate));
             gui.setResult("Currency " + abbreviation + " added");
             newStage.close();
 
