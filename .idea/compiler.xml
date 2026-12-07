@@ -17,6 +17,7 @@
         <module name="Module7_11" />
         <module name="Module6_2" />
         <module name="Module8_3" />
+        <module name="Module8_4" />
       </profile>
     </annotationProcessing>
     <bytecodeTargetLevel>
